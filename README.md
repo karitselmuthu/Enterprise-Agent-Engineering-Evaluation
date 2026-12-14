@@ -1,4 +1,8 @@
 # Enterprise-Agent-Engineering-Evaluation
+
+[![CI](https://github.com/karitselmuthu/Enterprise-Agent-Engineering-Evaluation/actions/workflows/ci.yml/badge.svg)](https://github.com/karitselmuthu/Enterprise-Agent-Engineering-Evaluation/actions/workflows/ci.yml)
+
+
 # 1. Project overview
   Attribute	         Recommendation
   Repository name	   Enterprise_Agent_Evaluation
