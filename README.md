@@ -1,5 +1,5 @@
 # Enterprise-Agent-Engineering-Evaluation
-[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/Enterprise-Agent-Engineering-Evaluation?style=flat-square)](https://github.com/karitselmuthu/Enterprise-Agent-Engineering-Evaluation/languages)
+**Languages:** [![Python 99.9%](https://img.shields.io/badge/Python-99.9%25-3776AB?style=flat-square)](https://github.com/karitselmuthu/Enterprise-Agent-Engineering-Evaluation/languages) [![Dockerfile 0.1%](https://img.shields.io/badge/Dockerfile-0.1%25-2496ED?style=flat-square)](https://github.com/karitselmuthu/Enterprise-Agent-Engineering-Evaluation/languages)
 
 [![CI](https://github.com/karitselmuthu/Enterprise-Agent-Engineering-Evaluation/actions/workflows/ci.yml/badge.svg)](https://github.com/karitselmuthu/Enterprise-Agent-Engineering-Evaluation/actions/workflows/ci.yml)
 
