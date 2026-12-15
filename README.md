@@ -1,4 +1,5 @@
 # Enterprise-Agent-Engineering-Evaluation
+[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/Enterprise-Agent-Engineering-Evaluation?style=flat-square)](https://github.com/karitselmuthu/Enterprise-Agent-Engineering-Evaluation/languages)
 
 [![CI](https://github.com/karitselmuthu/Enterprise-Agent-Engineering-Evaluation/actions/workflows/ci.yml/badge.svg)](https://github.com/karitselmuthu/Enterprise-Agent-Engineering-Evaluation/actions/workflows/ci.yml)
 
